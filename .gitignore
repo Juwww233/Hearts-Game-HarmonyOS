@@ -1,0 +1,56 @@
+# ===== Dependencies =====
+/node_modules
+/oh_modules
+.ohpm
+
+# ===== IDE / Editor =====
+/.idea
+*.iml
+
+# ===== DevEco Studio =====
+/local.properties
+/.hvigor
+.deveco
+/.appanalyzer
+appanalyzerCardConfig
+
+# ===== Build outputs =====
+**/build
+**/outputs
+**/cache
+**/dependencyMap
+
+# ===== Preview / Test / Report =====
+**/.preview
+**/.test
+**/report
+
+# ===== C++ Native =====
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+
+# ===== Signing (sensitive — never commit) =====
+*.p12
+*.jks
+*.keystore
+*.jceks
+**/keystore/
+**/signing/
+
+# ===== Logs =====
+*.log
+*.log.*
+
+# ===== OS generated =====
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===== Claude Code (local only) =====
+/.claude
+skills-lock.json
+settings.local.json
+DEVELOPMENT.md
+FEATURES.md

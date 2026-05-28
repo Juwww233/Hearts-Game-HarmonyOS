@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "红心大战"
+    },
+    {
+      "name": "vibrate_permission_reason",
+      "value": "用于游戏交互时的触觉反馈"
+    }
+  ]
+}
