@@ -4,11 +4,30 @@ import router from '@ohos.router';
 @Component
 struct Index {
   @State pulseScale: number = 1;
+  private pulseTimer: number = -1;
 
-  aboutToAppear(): void {
-    setInterval(() => {
+  onPageShow(): void {
+    if (this.pulseTimer !== -1) {
+      return;
+    }
+    this.pulseTimer = setInterval(() => {
       this.pulseScale = this.pulseScale === 1 ? 1.03 : 1;
     }, 800);
+  }
+
+  onPageHide(): void {
+    this.stopPulse();
+  }
+
+  aboutToDisappear(): void {
+    this.stopPulse();
+  }
+
+  private stopPulse(): void {
+    if (this.pulseTimer !== -1) {
+      clearInterval(this.pulseTimer);
+      this.pulseTimer = -1;
+    }
   }
 
   build() {
